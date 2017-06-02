@@ -1,0 +1,1 @@
+Moonscript Syntax highlighting for VS Code, How to install
